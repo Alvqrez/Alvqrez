@@ -1,67 +1,55 @@
-<div align="center">
+<a href="https://alvqrez.github.io/"><img src="assets/terminal.svg" alt="Leonardo Alvarez, desarrollador de software en Veracruz. Busco residencia profesional, primer empleo o proyectos freelance." width="840"></a>
 
-# Alvqreez
+Estudio Ingeniería en Sistemas Computacionales en el Tecnológico de Veracruz. Hago apps móviles con Flutter, sistemas web con React y Node, y un asistente de voz en Python que uso todos los días.
 
-**Full-Stack Developer · Flutter Specialist · Computer Technician**  
-📍 Veracruz, México
+Busco **residencia profesional**, primer empleo o proyectos freelance, en Veracruz o a distancia.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF6B6B?style=for-the-badge&logo=safari&logoColor=white)](https://alvqrez.github.io/)
-[![Email](https://img.shields.io/badge/Contact-EA4C89?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alvqrez.dev@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tulinkedin)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/TUUSUARIO)
+**[Portafolio](https://alvqrez.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/leonardo-alvqrez/)** · **[alvqrez.dev@gmail.com](mailto:alvqrez.dev@gmail.com)**
 
-</div>
+## Proyectos
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://rca.elprofecoss.tech"><img src="https://alvqrez.github.io/images/proyectos/rca.jpg" alt="Página de RCA con la captura de calificaciones"></a>
+      <h3>RCA</h3>
+      <p>Registro y cálculo de calificaciones, en uso en el Tecnológico de Veracruz. Aplica ponderaciones, puntos extra y el redondeo institucional. Hecho en equipo.</p>
+      <p><code>JavaScript</code> <code>Express</code> <code>MySQL</code></p>
+      <p><a href="https://rca.elprofecoss.tech">Ver demo</a> · <a href="https://github.com/Alvqrez/Sistema_RCA">Ver código</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://nodo-tecnologico.vercel.app"><img src="https://alvqrez.github.io/images/proyectos/nodo.jpg" alt="Página de NODO con un mapa de trayectoria estudiantil"></a>
+      <h3>NODO</h3>
+      <p>Comunidad universitaria que reúne eventos y grupos del campus, y convierte tu participación en una trayectoria que puedes ver crecer.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Supabase</code></p>
+      <p><a href="https://nodo-tecnologico.vercel.app">Ver demo</a> · Código privado</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center"><a href="https://github.com/Alvqrez/vexa"><img src="https://alvqrez.github.io/images/proyectos/vexa.jpg" alt="Pantalla de inicio de Vexa con el patrimonio neto" width="200"></a></p>
+      <h3>Vexa</h3>
+      <p>App de finanzas personales: gastos, presupuestos, metas y un módulo de inversiones con precio de Bitcoin en vivo.</p>
+      <p><code>Flutter</code> <code>Riverpod</code> <code>Isar</code> <code>FastAPI</code></p>
+      <p><a href="https://github.com/Alvqrez/vexa">Ver código</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center"><img src="https://alvqrez.github.io/images/proyectos/ruver.jpg" alt="Ruver con un viaje en camión trazado sobre el mapa de Veracruz" width="200"></p>
+      <h3>Ruver</h3>
+      <p>Rutas de camión de Veracruz y Boca del Río. Calcula viajes con hasta dos transbordos, hora de llegada y costo.</p>
+      <p><code>Flutter</code> <code>Supabase</code> <code>PostGIS</code> <code>OpenStreetMap</code></p>
+      <p>Código privado</p>
+    </td>
+  </tr>
+</table>
 
-## About
+**[Asistente Lia](https://github.com/Alvqrez/AsistenteLia)** · Asistente de voz para Windows. Abre apps y proyectos, pone alarmas y recordatorios, y busca archivos con órdenes en español. `Python`
 
-Full-stack developer building scalable, maintainable software products. Specialized in mobile development (Flutter/Dart) and backend systems. Pragmatic approach to architecture, performance-conscious, and focused on clean code patterns. Currently developing **Vexa Finance**, a personal finance management app, while exploring automation and fintech opportunities.
+**[NODO Vincula](https://github.com/Alvqrez/Nodo_Vincula)** · Seguimiento de residencias profesionales para residentes, asesores y la Jefatura de Vinculación. Hecho en equipo. `React` `TypeScript` `Express` `MySQL`
 
----
+## Con qué trabajo
 
-## Featured Project
-
-### **Vexa Finance** | Personal Finance Manager
-**Tech Stack:** Flutter · Dart · REST APIs · State Management  
-A mobile-first personal finance application with real-time expense tracking, budget management, and financial insights. Handles API integration, data persistence, and complex state management patterns.
-
----
-
-## Technical Stack
-
-**Languages**  
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-
-**Mobile & Frontend**  
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**⚙️ Backend & Tools**  
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
----
-
-## GitHub Activity
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Alvqrez&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Alvqrez&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800)
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Alvqrez&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/Alvqrez)
-
-</div>
-
----
-
-**Open to:** Collaboration on fintech projects · Backend architecture challenges · Local tech partnerships
+- **Móvil:** Flutter, Dart
+- **Web:** React, TypeScript, JavaScript, Tailwind CSS, Vite
+- **Servidor y datos:** Node.js, Express, MySQL, Supabase
+- **Automatización:** Python
