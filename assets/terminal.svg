@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 300" width="840" height="300" role="img" aria-labelledby="t">
-  <title id="t">Terminal: Leonardo Alvarez, desarrollador de software en Veracruz. Busca residencia profesional, primer empleo o proyectos freelance.</title>
+  <title id="t">Terminal: Leonardo Alvarez, desarrollador de software en Veracruz. Busca primer empleo o proyectos freelance.</title>
   <style>
     text{font-family:ui-monospace,SFMono-Regular,"Cascadia Code",Consolas,"Liberation Mono",Menlo,monospace;font-size:16px;fill:#a1a1aa;white-space:pre}
     .c{fill:#ededed}.g{fill:#4ade80}.d{fill:#8b8b94}.n{font-size:30px;font-weight:700;fill:#ededed}
@@ -18,6 +18,6 @@
   <text x="32" y="124" class="l l2 n">Leonardo Alvarez</text>
   <text x="32" y="152" class="l l2">Desarrollador de software · Veracruz, México</text>
   <text x="32" y="196" class="l l3"><tspan class="g">~ $</tspan><tspan class="c"> cat estado.txt</tspan></text>
-  <text x="32" y="224" class="l l4">Busco residencia profesional, primer empleo o freelance</text>
+  <text x="32" y="224" class="l l4">Busco primer empleo o proyectos freelance</text>
   <text x="32" y="264" class="l l5 g">~ $</text><rect x="70" y="250" width="9" height="18" fill="#4ade80" class="k"/>
 </svg>

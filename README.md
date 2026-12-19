@@ -1,4 +1,4 @@
-<a href="https://alvqrez.github.io/"><img src="assets/terminal.svg" alt="Leonardo Alvarez, desarrollador de software en Veracruz. Busco residencia profesional, primer empleo o proyectos freelance." width="840"></a>
+<a href="https://alvqrez.github.io/"><img src="assets/terminal.svg" alt="Leonardo Alvarez, desarrollador de software en Veracruz. Busco primer empleo o proyectos freelance." width="840"></a>
 
 Estudio Ingeniería en Sistemas Computacionales en el Tecnológico de Veracruz. Hago apps móviles con Flutter, sistemas web con React y Node, y un asistente de voz en Python que uso todos los días.
 
