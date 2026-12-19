@@ -27,14 +27,14 @@ Disponible en Veracruz o a distancia.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <p align="center"><a href="https://github.com/Alvqrez/vexa"><img src="assets/vexa.jpg" alt="Pantalla de inicio de Vexa con el patrimonio neto" width="200"></a></p>
+      <p align="center"><a href="https://github.com/Alvqrez/vexa"><img src="assets/vexa_gif.gif" alt="Demo de Vexa: la app de finanzas personales en uso" width="200"></a></p>
       <h3>Vexa</h3>
       <p>App de finanzas personales: gastos, presupuestos, metas y un módulo de inversiones con precio de Bitcoin en vivo.</p>
       <p><code>Flutter</code> <code>Riverpod</code> <code>Isar</code> <code>FastAPI</code></p>
       <p><a href="https://github.com/Alvqrez/vexa">Ver código</a></p>
     </td>
     <td width="50%" valign="top">
-      <p align="center"><img src="assets/ruver.jpg" alt="Ruver con un viaje en camión trazado sobre el mapa de Veracruz" width="200"></p>
+      <p align="center"><img src="assets/ruver_gif.gif" alt="Demo de Ruver: una ruta de camión con transbordos trazada sobre el mapa de Veracruz" width="200"></p>
       <h3>Ruver</h3>
       <p>Rutas de camión de Veracruz y Boca del Río. Calcula viajes con hasta dos transbordos, hora de llegada y costo.</p>
       <p><code>Flutter</code> <code>Supabase</code> <code>PostGIS</code> <code>OpenStreetMap</code></p>
